@@ -1,0 +1,20 @@
+# Compiled output. Eclipse rebuilds it, so it is never committed.
+bin/
+*.class
+
+# Your submission zip stays out of Git.
+*.zip
+
+# Eclipse. The files .project and .classpath, and the .settings files named
+# below, are the shared project definition. They are committed on purpose,
+# so the project imports with no setup. Everything else is personal.
+.metadata/
+.settings/*
+!.settings/org.eclipse.core.resources.prefs
+!.settings/org.eclipse.core.runtime.prefs
+!.settings/org.eclipse.jdt.core.prefs
+
+# Operating-system clutter.
+.DS_Store
+Thumbs.db
+desktop.ini
